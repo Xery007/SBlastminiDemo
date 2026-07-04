@@ -1,0 +1,16 @@
+﻿setup.py
+blastmini/__init__.py
+blastmini/blastmini.py
+blastmini/extend.py
+blastmini/index.py
+blastmini/models.py
+blastmini/output.py
+blastmini/parser.py
+blastmini/score.py
+blastmini/search.py
+blastmini/statistics.py
+blastmini.egg-info/PKG-INFO
+blastmini.egg-info/SOURCES.txt
+blastmini.egg-info/dependency_links.txt
+blastmini.egg-info/entry_points.txt
+blastmini.egg-info/top_level.txt

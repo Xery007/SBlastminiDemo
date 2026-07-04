@@ -1,0 +1,11 @@
+query_id	subject_id	score	identity_percent	alignment_length	query_start	query_end	subject_start	subject_end	evalue	bit_score
+read1	chr1	60	100.00	12	0	12	0	12		
+read1	chr1	60	100.00	12	0	12	4	16		
+read1	chr1	60	100.00	12	0	12	8	20		
+read1	chr1	60	100.00	12	0	12	12	24		
+read1	chr1	60	100.00	12	0	12	16	28		
+read1	chr1	60	100.00	12	0	12	20	32		
+read1	chr1	60	100.00	12	0	12	24	36		
+read1	chr1	60	100.00	12	0	12	28	40		
+read2	chr2	60	100.00	12	0	12	1	13		
+read2	chr2	60	100.00	12	0	12	5	17		

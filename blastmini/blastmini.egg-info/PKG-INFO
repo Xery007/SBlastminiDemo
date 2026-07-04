@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: blastmini
+Version: 1.0.0
+Summary: A minimal BLAST-like tool for nucleotide sequence search
+Author: gwx,xbt
+Requires-Python: >=3.7
+Dynamic: author
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,2 @@
+[console_scripts]
+blastmini = blastmini.blastmini:main
